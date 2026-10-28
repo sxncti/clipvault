@@ -5,6 +5,8 @@
 
 .clipvault-row {
     min-width: 430px;
+    padding-top: 4px;
+    padding-bottom: 4px;
 }
 
 .clipvault-row-label {
@@ -12,9 +14,9 @@
 }
 
 .clipvault-action-button {
-    border-radius: 8px;
-    padding: 6px;
-    margin-left: 3px;
+    border-radius: 6px;
+    padding: 4px;
+    margin-left: 2px;
 }
 
 .clipvault-action-button:hover,
@@ -28,9 +30,9 @@
 }
 
 .clipvault-thumbnail {
-    width: 96px;
-    height: 60px;
-    margin-right: 10px;
+    width: 64px;
+    height: 40px;
+    margin-right: 8px;
     border-radius: 6px;
     background-color: rgba(128, 128, 128, 0.15);
     background-size: contain;

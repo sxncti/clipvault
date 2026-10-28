@@ -14,6 +14,7 @@ import * as PopupMenu from 'resource:///org/gnome/shell/ui/popupMenu.js';
 
 const PASTE_DELAY_MS = 120;
 const MAX_VISIBLE_ITEMS = 12;
+const ACTION_ICON_SIZE = 16;
 const CLIPBOARD_TYPE = St.ClipboardType.CLIPBOARD;
 const MAX_IMAGE_BYTES = 32 * 1024 * 1024;
 const IMAGE_EXTENSIONS = {
@@ -332,6 +333,7 @@ class ClipboardIndicator extends PanelMenu.Button {
         });
         this._searchEntry.set_primary_icon(new St.Icon({
             icon_name: 'system-search-symbolic',
+            icon_size: ACTION_ICON_SIZE,
         }));
         this._searchItem.add_child(this._searchEntry);
         this.menu.addMenuItem(this._searchItem);
@@ -473,7 +475,7 @@ class ClipboardIndicator extends PanelMenu.Button {
             can_focus: true,
             reactive: true,
             accessible_name: accessibleName,
-            child: new St.Icon({icon_name: iconName}),
+            child: new St.Icon({icon_name: iconName, icon_size: ACTION_ICON_SIZE}),
         });
         button.connect('clicked', callback);
         return button;
